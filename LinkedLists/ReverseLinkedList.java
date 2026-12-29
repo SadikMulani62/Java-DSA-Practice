@@ -1,5 +1,11 @@
 package LinkedLists;
 
+class ListNode {
+    int val;
+    ListNode next;
+    ListNode(int val) { this.val = val; }
+}
+
 // LeetCode 206: Reverse Linked List
 // Time: O(n) | Space: O(1)
 // Key idea: Save next node before reversing curr.next to avoid losing the list.
